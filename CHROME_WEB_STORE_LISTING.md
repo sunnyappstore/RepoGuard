@@ -36,8 +36,6 @@ All scanning runs locally in your browser. RepoGuard does not collect, store, or
   > Used strictly to store user preferences (optional GitHub PAT, cache TTL, max files) and temporary repository scan cache locally in `chrome.storage.local`.
 - **`sidePanel`:**
   > Displays the RepoGuard security report, findings breakdown, local folder scanner, and settings UI alongside the active GitHub tab.
-- **`activeTab`:**
-  > Allows the extension to associate the Side Panel with the currently active browser tab when the user clicks the toolbar icon or RepoGuard badge.
 - **Host Permissions (`https://github.com/*`, `https://api.github.com/*`):**
   > `https://github.com/*` is used by the content script to detect repository navigation and inject the RepoGuard status badge. `https://api.github.com/*` is used to fetch the repository file tree and high-risk target files for client-side scanning.
 - **Remote Code:**

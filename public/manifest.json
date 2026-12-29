@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "RepoGuard: GitHub Repo Security Scanner",
   "short_name": "RepoGuard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Pre-flight GitHub & local repo security scanner. Detects supply-chain malware, risky VS Code tasks & leaked API keys.",
   "icons": {
     "16": "icons/icon16.png",
@@ -11,8 +11,7 @@
   },
   "permissions": [
     "storage",
-    "sidePanel",
-    "activeTab"
+    "sidePanel"
   ],
   "host_permissions": [
     "https://github.com/*",
