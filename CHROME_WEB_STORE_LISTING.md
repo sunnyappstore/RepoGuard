@@ -16,7 +16,7 @@ Pre-flight GitHub & local repo security scanner. Detect supply-chain malware, su
 
 ## 4. Detailed Description (Policy-Compliant)
 ```text
-RepoGuard is a privacy-first pre-flight security scanner for GitHub repositories and local project folders. Before you clone a repository, run npm install, or open a project in an editor, RepoGuard inspects high-risk configuration and script files directly in your browser with zero telemetry.
+RepoGuard is a privacy-first pre-flight security scanner for GitHub repositories and local project folders. If you are looking for a fast repo guard before cloning a repository, running npm install, or opening a project in an editor, this GitHub repo scanner inspects high-risk configuration and script files directly in your browser with zero telemetry.
 
 How RepoGuard helps developers:
 • Real-Time GitHub Pre-Flight Badge: Automatically inspects public repositories you browse without cloning and displays a status badge (Safe, Warnings, or Critical Risk) next to the repository header.
